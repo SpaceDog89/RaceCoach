@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4
+
+**New**
+- RaceCoach is now available in English and Dutch: all screens, corner advice, setup advice and reports.
+- It follows the Windows language: Dutch if Windows is Dutch, English otherwise. You can change this under Settings.
+- RaceCoach can start with Windows and record your laps in the background, even with its window closed. Choose this in the installer or under Settings.
+- When a session ends while the window is closed, a message near the clock takes you to your analysis.
+- RaceCoach warns you when Automobilista 2 is running without sharing its data, and tells you which game option to change.
+
+**Improved**
+- The installer is now in English.
 ## 1.3
 
 **New**
