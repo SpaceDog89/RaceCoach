@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6
+
+**Improved**
+- RaceCoach now has a window of its own and no longer opens Microsoft Edge. It remembers its size and position.
+- The option for other devices is now called "View RaceCoach in a browser" and also mentions phones and other PCs.
+
 ## 1.5
 
 **Improved**
