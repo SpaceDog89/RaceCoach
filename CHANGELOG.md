@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5
+
+**Improved**
+- The installer and Settings now explain automatic start more clearly: RaceCoach runs as a normal program with an icon near the clock, not as a Windows service.
+
 ## 1.4
 
 **New**
