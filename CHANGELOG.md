@@ -1,17 +1,33 @@
 # Changelog
 
+## 1.3
+
+**New**
+- The installer lets you choose the installation folder. You can also move an existing installation.
+- The installer shows its progress step by step.
+
+**Improved**
+- When RaceCoach is already installed, the installer shows both versions and offers to update to the latest one.
+- The installer is now sharp on displays with scaling.
+
+## 1.2
+
+**Fixed**
+- Right after installation, RaceCoach opened three empty windows saying "can't reach this page" and then closed itself.
+- RaceCoach now only stops when you actually close its window.
+
 ## 1.1
 
-**Nieuw**
-- Meerdere ghosts per baan en auto worden bewaard. In een sessie met een ghost kies je met welke je vergelijkt.
-- De werklijst telt al je geldige rondes mee: per bocht zie je of je er elke ronde tijd verliest of maar één keer.
-- Je voornaam en die van de ghost komen uit Automobilista 2 en staan op alle labels.
-- Installatiebestand met snelkoppelingen, ook om bij te werken. Je rondes en instellingen blijven staan.
-- Eigen pictogram en de regel "Powered by OtterRacing".
+**New**
+- Multiple ghosts are kept for each track and car. In a session with a ghost, you choose which one to compare with.
+- The work list now counts all your valid laps: for each corner you see whether you lose time every lap or only once.
+- Your first name and the ghost's first name come from Automobilista 2 and appear on all labels.
+- An installer with shortcuts that can also update RaceCoach. Your laps and settings are kept.
+- A custom icon and the line "Powered by OtterRacing".
 
-**Verbeterd**
-- In een sessie zonder ghost zie je geen ghost-onderdelen meer.
+**Improved**
+- Ghost features are hidden in sessions without a ghost.
 
-**Opgelost**
-- De melding "pagina niet beschikbaar" bij het starten van een nieuwe versie.
-- Bij twee ghosts tegelijk kon een ronde wegvallen terwijl de ghosts werden opgeslagen.
+**Fixed**
+- The "can't reach this page" error when the previous window was still closing.
+- With two ghosts at once, a lap could be lost while the ghosts were being saved.
