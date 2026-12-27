@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.22
+
+This version comes from a full check of RaceCoach on reliability, speed and security.
+
+**Fixed**
+- iRacing: laps are recorded again when practice turns into qualifying or the race. They used to be missing until you left the session.
+- iRacing: two laps in a row that do not count can no longer become your fastest lap.
+- A slow or full disk no longer costs you the lap you are driving: laps are now stored in the background.
+- One damaged lap file no longer blocks your sessions and analyses. New laps are stored in a way that survives a power cut.
+- Your record stays when you delete a session, also after RaceCoach was cut off.
+- Importing several separate laps at once keeps all of them.
+- Setup advice no longer counts the out lap. Your practice corner stays the same corner when RaceCoach learns the track better.
+- The Film tab no longer fails in sessions where some laps have no position on track.
+
+**Improved**
+- Much faster with many sessions, and less work for the disk while you drive.
+- Tablets and phones now say so clearly when the connection to the PC is lost, recover by themselves and load the new screens after an update.
+- Better readable red numbers, larger corner buttons on the map, and better support for keyboard and screen readers. Click the film to play or pause, also in full screen.
+
+**Security**
+- Other devices on your network can no longer switch games or iRacing telemetry off. That is only possible on the PC.
+- Other websites and devices can no longer reach the part of RaceCoach that is meant for this PC only.
+- Restoring a backup only accepts files that RaceCoach makes itself.
+
 ## 1.21
 
 **Fixed**
