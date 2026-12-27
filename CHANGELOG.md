@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.17
+
+**New**
+- Update from inside the app: RaceCoach tells you when a new version is out and downloads and installs it with one click. You can switch the check off in Settings.
+- Practice corner: choose one corner and see in very large type after every pass whether you were faster, and why. Made to read on an iPad next to your screen.
+- Race pace: a new tab in the analysis for runs of 5 laps or more. It shows how consistent you are, when your pace drops, which corners cost you time at the end, and your fuel and tyre wear.
+- Compare your cars: two cars on the same track, corner by corner, with a map that shows where each car is faster.
+- Week overview: how much you drove, your new records and one corner to work on.
+- Weather and notes: every session shows track and air temperature and rain, and you can add your own note, such as a setup change. You see both in Sessions, Analysis and Progress.
+- Clean up: delete sessions you do not need. They go to a bin inside RaceCoach first, so you can restore them.
+- Backup: save all your laps, records, notes and ghosts in one file and restore them on this or another PC.
+
+**Good to know**
+- Weather, fuel and tyre wear are stored from this version on; older laps do not have them. iRacing does not share tyre wear, and Assetto Corsa EVO shares neither tyre wear nor rain.
+
 ## 1.16
 
 **New**
