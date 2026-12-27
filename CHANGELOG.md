@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.7
+
+**New**
+- RaceCoach now also works with F1 25 (including the 2026 Season Pack), F1 24, Le Mans Ultimate and Assetto Corsa EVO.
+- F1 time trials: a rival's ghost is recorded and compared with your laps, as in Automobilista 2.
+- Setup advice from tyres and brakes is available for the new games too, as far as each game shares that data.
+- Settings has a list of games. Switch a game off and RaceCoach no longer reads it.
+- Each game has a light: green when data is coming in, orange when the game is running without data yet, red when something is wrong, with what to change.
+- Each game shows which options to set in the game itself.
+- Port for F1 can be changed, so RaceCoach and SimHub can be used together.
+
+**Improved**
+- RaceCoach now waits for an active session instead of naming two games, and follows you when you switch to another game.
+- Lap times in Automobilista 2 are more exact around the start/finish line.
+
 ## 1.6
 
 **Improved**
