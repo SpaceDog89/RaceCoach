@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18
+
+**New**
+- Full screen on a tablet or phone: switch it on in Settings on that device and the bars of Android disappear. It is remembered per device and also works from the home screen.
+
 ## 1.17
 
 **New**
