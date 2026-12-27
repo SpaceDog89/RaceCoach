@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.19
+
+**Fixed**
+- Tablets held upright: lap times in Sessions no longer run into each other.
+- Every screen now adapts to the space it really has, on phones, tablets in both directions and small windows on the PC. This fixes cut-off numbers in Compare your cars, squeezed text in Sessions, Settings and Progress, and corner labels that overlapped on the map.
+- All tabs of the analysis are visible on a tablet held upright.
+
 ## 1.18
 
 **New**
