@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.20
+
+**Changed for new installations**
+- Full screen is on by default on Android tablets and phones. The bars disappear at your first tap.
+- "Compare with others" is off by default, so you start with only your own times. Ghosts you race against are still saved; switch it on in Settings to see them.
+
+If you already use RaceCoach, nothing changes: an update keeps all your settings as they are.
+
 ## 1.19
 
 **Fixed**
