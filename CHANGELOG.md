@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.14
+
+**New**
+- The track map on the Drive screen now shows where you lose time. After 3 valid laps every corner gets its number and a colour from green to red, updated after each lap.
+
+**Improved**
+- Click Analysis at any time while driving to open your current session. Recording carries on, so you no longer have to stop first.
+- The Drive screen keeps showing laps and advice until you open the analysis, and then starts afresh.
+- The Stop and analyse button is gone.
+
 ## 1.13
 
 **Improved**
