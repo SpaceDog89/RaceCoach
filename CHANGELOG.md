@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.16
+
+**New**
+- Progress: see whether you are getting faster on a track with a car, across all your sessions. A chart shows your best and typical lap per session.
+- Progress per corner: which corners improved, which got slower and where you keep losing time. Click a corner to see its own chart.
+- It uses the sessions you already recorded. Open it from Sessions or from any analysis.
+
 ## 1.15
 
 **Fixed**
