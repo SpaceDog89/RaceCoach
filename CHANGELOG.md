@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10
+
+**New**
+- Sessions: fold each track open or closed inside its game.
+- Each game has a button to expand or collapse all its tracks at once. RaceCoach remembers what you folded away.
+
 ## 1.9
 
 **New**
