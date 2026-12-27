@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.13
+
+**Improved**
+- The Drive screen has a new, realistic picture of a race car at sunset. It keeps its proportions on every screen, so it is no longer zoomed in on wide monitors.
+
 ## 1.12
 
 **New**
