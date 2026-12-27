@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8
+
+**New**
+- Sessions shows your fastest lap ever for every track and car, next to the ghost you used last. One click compares the two.
+- In the analysis you choose which lap of yours to use: the fastest of this session or your fastest ever. All tabs follow that choice.
+- You can also compare a session with your own fastest lap ever.
+- Saved ghosts are now available in every session on the same track with the same car, including sessions driven without a ghost.
+
+**Improved**
+- Analysis asks you to choose a session first instead of opening one by itself.
+- Lap times at the top of the analysis are now shown against your fastest lap ever.
+
 ## 1.7
 
 **New**
