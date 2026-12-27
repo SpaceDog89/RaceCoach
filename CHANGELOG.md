@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.24
+
+**New**
+- Summary: every session now opens with a short explanation in plain words. It gives you at most three corners to work on, what to do there, how to go about it and how much time it costs you now.
+- A clip for each of those corners shows your usual lap next to your best attempt, from above and at half speed: your line, where you brake and where you get on the throttle. You can also watch it in 3D.
+- The summary also mentions a habit that costs you time in several corners, what mistakes cost you, and what already goes well.
+- It is part of saved reports too, so you can share it with someone else.
+
 ## 1.23
 
 **New**
