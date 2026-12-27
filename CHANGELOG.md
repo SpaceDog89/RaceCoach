@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.26
+
+**New**
+- Own server: view your sessions when your PC is off. After driving, RaceCoach sends them to a Docker container on your own network, for example on a NAS or mini PC. Under **Settings > Own server** you can copy a ready-made stack for Portainer.
+- The server shows everything you need to look back: sessions, summary, clips, film, telemetry and progress. It is for viewing only. You drive, write notes and delete on your PC, and the server follows.
+- Your PC keeps everything as before. If the server cannot be reached, RaceCoach tries again later. Nothing is sent while you are driving.
+
 ## 1.25
 
 **Improved**
