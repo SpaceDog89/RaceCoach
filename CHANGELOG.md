@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.15
+
+**Fixed**
+- RaceCoach could make the game stutter. Its window kept drawing while it was hidden behind the game; now it stops completely until you can see it again. Laps are still recorded.
+- Reading the game takes far less work, and RaceCoach no longer gets priority over the game.
+
 ## 1.14
 
 **New**
