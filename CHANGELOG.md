@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.25
+
+**Improved**
+- Clearer Dutch text on the button that checks for a new version.
+
 ## 1.24
 
 **New**
