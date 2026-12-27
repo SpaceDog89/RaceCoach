@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.21
+
+**Fixed**
+- The installer window is readable again on screens with display scaling, such as a laptop, a 4K screen or a remote desktop connection. Before, the text was cut off and the buttons were too small.
+
 ## 1.20
 
 **Changed for new installations**
