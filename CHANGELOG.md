@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.11
+
+**New**
+- Sessions: if you drove more than one car on a track, each car now has its own row that you can fold open or closed. The car you used last is at the top, marked "Last used" and already open. The other cars show your fastest lap and when you last drove them.
+- Each track shows which car you used there last, also when it is folded away.
+
 ## 1.10
 
 **New**
