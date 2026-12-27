@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.23
+
+**New**
+- Keep the screen on: an iPad or iPhone that shows RaceCoach no longer dims or locks while you drive. It starts at your first tap. You can switch it off on the device itself under Settings.
+- The same place explains how to keep the brightness fixed. Only the device itself can do that, not a web page.
+
 ## 1.22
 
 This version comes from a full check of RaceCoach on reliability, speed and security.
