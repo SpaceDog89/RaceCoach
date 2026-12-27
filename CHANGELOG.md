@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12
+
+**New**
+- Settings has a new switch, "Compare with others". Switch it off to focus only on your own times: ghosts, world records and other drivers disappear from every screen, and you compare with your own fastest lap. Ghosts you race against are still saved, so nothing is lost when you switch it back on.
+
+**Improved**
+- Cars without a saved ghost no longer show an empty ghost section.
+
 ## 1.11
 
 **New**
