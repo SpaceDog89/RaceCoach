@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.9
+
+**New**
+- Automobilista 2: your fastest lap ever is now your real record in the game, also if you drove it before you used RaceCoach. It is read as soon as you drive on that track with that car.
+- Choose your own time as the ghost in Time Trial and drive one full lap: RaceCoach takes over that lap, so you can compare your record with any other ghost.
+
+**Improved**
+- Sessions now has a clear block for each game. Click the name of a game to fold its sessions away; RaceCoach remembers your choice.
+- Sessions is easier to read on wide screens.
+
 ## 1.8
 
 **New**
