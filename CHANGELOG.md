@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.29
+
+**Improved**
+- **Log out** is now easy to find: on the server at the top of **Sessions**, and on your PC under **Settings**, also if the server is your own. Sessions that were already sent stay on the server.
+
 ## 1.28
 
 **Improved**
