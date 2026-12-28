@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.30
+
+**Fixed**
+- The administrator of a server can now log in again with their own account after logging out, on the PC where the stack was made. Managing accounts under **Settings > Admin** then works again right away.
+- Without a server address, **Admin** now explains what to fill in instead of showing no accounts.
+
 ## 1.29
 
 **Improved**
