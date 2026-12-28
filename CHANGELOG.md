@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.36
+
+**New**
+- **Dashboard**: a new tab under **Drive** with a full racing dashboard for races and sessions: shift lights, gear, speed, flags and penalties, the cars around you with their gaps, lap times with a live delta, tyres, fuel with the amount to add, and your car settings. It works on your PC, tablet and phone, upright and sideways.
+- **Full screen** button on the Dashboard, and an exit button that stays in view while it is full screen.
+- What you see depends on what the game shares. Assetto Corsa EVO does not share other cars or tyre wear, and in iRacing tyre temperatures and wear only change in the pits.
+
 ## 1.35
 
 **Improved**
