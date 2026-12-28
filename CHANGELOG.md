@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.42
+
+**New in the spotter**
+- Tells you right away when the game invalidates your lap, for example for track limits. Not in a race, and not in iRacing, which only tells this after the lap.
+- Warns you when the car starts to slide. Afterwards you hear whether it came from too much throttle or from braking too hard, or that you spun. Works in every game, but is still experimental in Assetto Corsa EVO.
+- Notices when you fly off the track. The third time in a session it cannot resist a joke.
+
 ## 1.41
 
 **New: the spotter**
