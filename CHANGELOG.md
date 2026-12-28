@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.38
+
+**Improved**
+- The brake bias (**BB**) on the **Dashboard** now shows both front (F) and rear (R), just like in the games.
+
 ## 1.37
 
 **Improved**
