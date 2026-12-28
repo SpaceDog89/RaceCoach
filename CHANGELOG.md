@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.45
+
+- Does less while you drive: no longer asks Windows for the sound devices every few seconds, and looks for other games less often.
+- Tip in the settings: Automobilista 2 has its own radar. A window on top of the game, like the radar of RaceCoach, can cause stutters on some computers; the radar of the game does not need one.
+- The radar uses a picture format that more graphics cards can show as a separate layer.
+- The spotter no longer says "car left" or "car right" twice when one reading from the game fails.
+
 ## 1.44
 
 **Radar**
