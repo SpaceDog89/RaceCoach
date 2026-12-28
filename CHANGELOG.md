@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.27
+
+**New**
+- Own server: log in with a name and password. Several people can now use the same Docker container, each from their own PC. Everyone sees only their own sessions.
+- You choose who gets access under **Settings > Own server** on your PC. On the other PC, choose **Log in to someone else's server** in the same place and enter the address, name and password. No second container and no change to your stack.
+- On the server you can change your own password and log out under **Settings**.
+
+**Improved**
+- A server without a valid key in its stack now tells you so when you open it, instead of staying empty.
+
 ## 1.26
 
 **New**
