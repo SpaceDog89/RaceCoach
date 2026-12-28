@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.37
+
+**Improved**
+- The **Dashboard** now fills the whole screen in full screen: the empty edges and the bar at the bottom are gone.
+- The texts on the dashboard, including flags and warnings, now follow the language of RaceCoach.
+- To leave full screen, tap the small cross in the top right corner of the dashboard.
+
 ## 1.36
 
 **New**
