@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.47
+
+**The spotter is now also your race engineer** (in a race; switch it off under **Settings > Spotter > Race-engineer**)
+- **Tyres:** cold at the start and when they are up to temperature, which tyres overheat, and when they are half worn or almost gone.
+- **Brakes:** front or rear brakes that overheat.
+- **Gaps:** at most one per lap, to the car ahead or behind you in the standings, and whether someone is catching up. A car that is closing in on you comes first.
+- **Fuel:** after three laps you hear whether you have enough to the finish, or at least how many litres to add. In F1, where you cannot refuel, it tells you to save fuel.
+- What you hear depends on what the game shares. Tyre temperature, wear and brakes: Automobilista 2, Le Mans Ultimate and F1. Assetto Corsa EVO: tyre temperature only. iRacing: gaps and fuel, because it does not share tyre data while you drive.
+
 ## 1.46
 
 - **SimRadar has been removed.** On some computers a radar window on top of the game makes the game stutter, and we found no way around that. If SimRadar is still installed, RaceCoach removes it by itself, including its start with Windows.
