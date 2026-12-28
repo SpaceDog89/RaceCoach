@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.33
+
+**Improved**
+- The switch for iRacing telemetry is now under **Settings > Games > iRacing**, together with the other iRacing information.
+
 ## 1.32
 
 **Improved**
