@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.28
+
+**Improved**
+- Settings now show only what most people need for syncing: **Log in to a server for external sync**. Enter the address, name and password you got from the administrator of the server.
+- Everything for running your own server has moved to **Settings > Admin**, behind a password. Servers and logins that are already set up keep working.
+- The list of people who can log in now appears by itself once the server has been updated.
+
 ## 1.27
 
 **New**
