@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.44
+
+**Radar**
+- Should stop the game from stuttering while the radar is on screen. The radar is now handed to the graphics card as a separate layer, so that Windows does not have to rebuild every frame of the game. Whether that works depends on the graphics card and screen; if not, the radar works as before.
+
+**Spotter**
+- When an engine blows up quickly, you only hear that it is gone, not every step before it.
+
 ## 1.43
 
 **Spotter**
