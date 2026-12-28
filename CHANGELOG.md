@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.32
+
+**Improved**
+- Settings are tidier. Each game is now one line with its light and switch; click a game for its status and instructions.
+- New versions are at the top of **Settings**.
+- **Admin** has its own place in the menu, below Settings.
+
+**Removed**
+- Settings no longer offers to compare with a recording of another driver. Ghosts and importing your own recordings still work.
+
 ## 1.31
 
 **Improved**
