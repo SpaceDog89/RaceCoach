@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.34
+
+**New**
+- **Drive** now shows a large live delta to your own fastest lap with this car on this track: green when you are faster, red when you are slower. It replaces the small gap to a ghost; how you compare with the ghost per corner is still shown on the same page.
+
 ## 1.33
 
 **Improved**
