@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.41
+
+**New: the spotter**
+- A voice talks to you while you drive, in English or Dutch. It is on by default and starts with a radio check when a session begins. Switch it off with one button on the **Drive** screen, also from your tablet, or in **Settings > Spotter**.
+- In a race: a car on your left or right, three wide, clear, a car close behind, flags, penalties, your position when it changes, your lap time, the last lap, and a warning if your fuel does not last until the finish.
+- In a time trial in Automobilista 2, F1 24 and F1 25: your lap time and up to three driving tips per lap. A tip comes just before the corner, for example "Corner four, you are braking too early". Tips compare your last lap with your own best pass through each corner, so they start once RaceCoach knows a few laps on that track with that car.
+- Fill in your name in Settings. For names that have been recorded, the spotter uses it.
+- Choose the volume, the headphones or speakers, and whether it sounds like a radio.
+- Works in the same games as SimRadar, and does not need SimRadar. Do you use CrewChief or the iRacing spotter? Switch that off, or you hear everything twice.
+- The voice is computer generated (Supertonic 3).
+
 ## 1.40
 
 **Fixed**
