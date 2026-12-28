@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.43
+
+**Spotter**
+- In Automobilista 2 you now hear what is wrong with the car: coolant leak, overheating, oil pressure, engine, suspension, bodywork, brakes, clutch, a puncture or a lost wheel, and that the engine is gone.
+- In Automobilista 2 you also hear what race control wants: which penalty you have, when to pit, full course yellow, whether the pits are open, a warning or a disqualification.
+- The game does not pass on the text on its screen, so the spotter works this out from the state of the car. The coolant leak is new and may still need tuning.
+- No longer warns about a slide that you catch. You do still hear it when you spin or leave the track.
+
 ## 1.42
 
 **New in the spotter**
