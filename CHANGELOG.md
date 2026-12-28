@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.35
+
+**Improved**
+- **Drive** is calmer: the delta is now at the top, followed by speed, pedals, track map and laps. The running lap time and the ghost comparison per corner are gone; you still find the ghost comparison under **Analysis**.
+- **Where can you gain?** is now at the bottom and collapsed. Click it to open it; RaceCoach remembers your choice.
+- You now choose your practice corner under **Analysis > Coach**. The result of each pass still appears on **Drive**, but only while a practice corner is set.
+
 ## 1.34
 
 **New**
