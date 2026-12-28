@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.31
+
+**Improved**
+- The session list on the server now updates by itself when new sessions arrive.
+- If your server has its own domain name, the stack you copy under **Settings > Admin** now contains it.
+- Deleted sessions and removed people are now wiped from the server after 30 days. Nothing changes on your PC.
+- Behind a proxy with https, your login on the server is only ever sent encrypted.
+
 ## 1.30
 
 **Fixed**
