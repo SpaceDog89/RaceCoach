@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.40
+
+**Fixed**
+- **SimRadar** could cause micro stutters in the game. Its transparent window lay on top of the game all the time, also when it was empty. Now it is only there when a car is close, and it leaves the graphics card alone. RaceCoach updates SimRadar by itself.
+- SimRadar no longer reacts to ghosts in a time trial (Automobilista 2, F1 24 and F1 25).
+
 ## 1.39
 
 **New**
