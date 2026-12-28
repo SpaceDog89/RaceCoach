@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.46
+
+- **SimRadar has been removed.** On some computers a radar window on top of the game makes the game stutter, and we found no way around that. If SimRadar is still installed, RaceCoach removes it by itself, including its start with Windows.
+- The spotter stays and still says "car left" and "car right". Automobilista 2 also has a radar of its own.
+
 ## 1.45
 
 - Does less while you drive: no longer asks Windows for the sound devices every few seconds, and looks for other games less often.
