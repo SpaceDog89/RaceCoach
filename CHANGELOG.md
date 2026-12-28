@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.39
+
+**New**
+- **SimRadar**: a small radar on top of your game that appears when someone is beside you or close behind. Install it with one click under **Settings > SimRadar**. There you also choose whether it starts automatically with Windows, and you can move, stop or remove it. It works in iRacing, Automobilista 2, Le Mans Ultimate, F1 24, F1 25 and Assetto Corsa EVO. Set your game to borderless window.
+- In F1, RaceCoach passes the game's data on to SimRadar, so both work at the same time.
+
 ## 1.38
 
 **Improved**
