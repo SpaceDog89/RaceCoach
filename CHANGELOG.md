@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.49
+
+**The spotter tells you when you beat a ghost**
+- In Time Trial you hear right after the finish that you beat the ghost, and by how much: "You beat the ghost, by zero, point three seconds."
+- Once for each ghost, and only for a valid lap. A new, faster ghost counts again. For your own ghost you hear it once per session.
+- Works in Automobilista 2, F1 24 and F1 25, if **Compare with others** is on.
+
 ## 1.48
 
 **Your own server: see each other's fastest lap**
