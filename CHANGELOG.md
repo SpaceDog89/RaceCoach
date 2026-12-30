@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.58
+
+- You can now also choose the spotter under **Drive**, next to the button that switches it on and off. This works on your tablet and phone too. You hear a radio check right after you choose.
+
 ## 1.57
 
 - New spotter voice: **Natasha**. She has a low, husky voice, flirts with you and makes suggestive jokes, in Dutch and English. She tells you everything the other two do, and stays short when it matters, such as with a car beside you. At moments like your fastest lap and the finish she has several lines, so you do not keep hearing the same one.
