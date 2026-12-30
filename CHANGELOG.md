@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.50
+
+**Choose a male or female spotter**
+- Under **Settings > Spotter > Voice** you can now choose between a male and a female voice. She says everything he does, in Dutch and English. You hear a radio check right after you choose.
+- The male voice stays the default. The download is about 10 MB larger because of the second voice.
+
 ## 1.49
 
 **The spotter tells you when you beat a ghost**
