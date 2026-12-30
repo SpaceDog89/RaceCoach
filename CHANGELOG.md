@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.56
+
+- Coming up next: **You are currently driving here** now only appears once everyone has set a valid lap time on that track, so not when one of you is practising ahead. The seven days until the next track count from then.
+- Removed the line there that said which games have the track.
+
 ## 1.55
 
 - Coming up next: as soon as one of you has driven on the track at the top, it says **You are currently driving here**. Seven days after that first drive RaceCoach puts up a new track. Before, that only happened once everyone had driven there.
