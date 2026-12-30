@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.53
+
+**Coming up next**
+- At the top of Sessions you now see which track is up next, with a drawn landscape and the course of the track, on which a small car drives the right way round. The Drive page shows it in a small bar.
+- RaceCoach suggests a track you have not driven yet, or not for a long time. Under **Admin** you can put up another one from the tracks of Automobilista 2 and F1 25.
+- With your own server everyone sees the same track. Once everyone has driven there, a new suggestion appears.
+
 ## 1.52
 
 **The fastest lap of others, also on your PC**
