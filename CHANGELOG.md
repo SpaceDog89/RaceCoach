@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.57
+
+- New spotter voice: **Natasha**. She has a low, husky voice, flirts with you and makes suggestive jokes, in Dutch and English. She tells you everything the other two do, and stays short when it matters, such as with a car beside you. At moments like your fastest lap and the finish she has several lines, so you do not keep hearing the same one.
+- You choose her under **Settings > Spotter > Voice**. If you change nothing, you keep the voice you have.
+
 ## 1.56
 
 - Coming up next: **You are currently driving here** now only appears once everyone has set a valid lap time on that track, so not when one of you is practising ahead. The seven days until the next track count from then.
