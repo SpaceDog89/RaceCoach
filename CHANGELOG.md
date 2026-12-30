@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.59
+
+- The spotter's male voice (**Man**) is new and sounds more like a real person. He says the same things as before, in Dutch and English. If you use Natasha or the woman, nothing changes.
+
 ## 1.58
 
 - You can now also choose the spotter under **Drive**, next to the button that switches it on and off. This works on your tablet and phone too. You hear a radio check right after you choose.
