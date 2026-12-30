@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.48
+
+**Your own server: see each other's fastest lap**
+- Everyone who logs in on the same server now automatically sees the fastest lap of the others, per track and car, and can compare with it per corner. Before, you only saw the ghost you once drove against, even if that person had become faster since.
+- Sharing is on by default. Each person can switch it off on the server under **Settings > Share my fastest laps**. Sessions, other laps and notes stay private.
+- If someone's record in the game was not recorded by RaceCoach, you see that time as well.
+- To see laps of others, **Compare with others** must be on in your settings on the server.
+- Your server updates itself within about 6 hours. Nothing changes in the app on your PC.
+
 ## 1.47
 
 **The spotter is now also your race engineer** (in a race; switch it off under **Settings > Spotter > Race-engineer**)
