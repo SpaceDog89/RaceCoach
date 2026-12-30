@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.52
+
+**The fastest lap of others, also on your PC**
+- If you use your own server, RaceCoach on your PC now shows the same fastest laps of the others as the server does. Before, it only knew the ghosts saved on that PC, which could be older. Your server has to be on 1.52 too.
+- It is updated within a minute, but never while you are driving. Whoever does not share stays invisible.
+- RaceCoach now always picks the fastest lap of the other driver. You can still choose older ghosts from the list.
+- New **Refresh** button on the Sessions page. On your PC it also gets the latest laps from your server right away.
+
+**What is new, in your own language**
+- If RaceCoach is set to Dutch, the text you see with an update is now in Dutch too. You will notice this from the next update on, because the version you have now still shows the English text.
+
 ## 1.51
 
 **Automobilista 2: your first lap is now recorded**
