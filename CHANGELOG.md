@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.51
+
+**Automobilista 2: your first lap is now recorded**
+- The first lap of a Time Trial was never saved, even though it counts in the game. So a record set in that lap was missing in RaceCoach, and others on your server kept seeing your older lap. It is now recorded like any other lap.
+- Pausing the game halfway through a lap no longer throws that lap away.
+- RaceCoach now keeps a short diary of the recording in `opname.txt`, in its folder under Documents, so a missing lap can be explained.
+
+**Your own server**
+- If someone's record in the game was not recorded by RaceCoach, you now see that record first. Comparing per corner uses their fastest recorded lap.
+- A session you drove against an older ghost is now compared with that person's newest fastest lap. The old ghost can still be chosen from the list.
+
 ## 1.50
 
 **Choose a male or female spotter**
