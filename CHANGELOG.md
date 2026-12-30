@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.54
+
+- Sessions: when your fastest lap is next to that of another driver, the faster one is now green and the slower one red, no matter whose it is.
+
 ## 1.53
 
 **Coming up next**
