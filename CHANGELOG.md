@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.55
+
+- Coming up next: as soon as one of you has driven on the track at the top, it says **You are currently driving here**. Seven days after that first drive RaceCoach puts up a new track. Before, that only happened once everyone had driven there.
+- Removed a sentence there that was not needed.
+
 ## 1.54
 
 - Sessions: when your fastest lap is next to that of another driver, the faster one is now green and the slower one red, no matter whose it is.
