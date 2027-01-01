@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60
+
+- **Drive > Overview** now has a **Full screen** button too, in the same place as on the Dashboard. The menu on the left, the title and the tabs disappear, and the gap to your fastest lap and the track map become larger.
+- At the top right of the full screen you can still switch the spotter on and off and choose the voice. Close it with the cross or Esc. It works on your tablet and phone too.
+
 ## 1.59
 
 - The spotter's male voice (**Man**) is new and sounds more like a real person. He says the same things as before, in Dutch and English. If you use Natasha or the woman, nothing changes.
