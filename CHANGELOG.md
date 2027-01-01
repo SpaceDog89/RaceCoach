@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.67
+
+- **New logo:** the Dashboard now has the otter with the blue helmet. You see it large while waiting for a session and small next to the gear. The otter is also at the top left of **Overview** and **Standings**.
 ## 1.66
 
 - New: **Standings**, a third screen under **Drive** next to Overview and Dashboard, also in full screen. On the left you see who is in which position, with the gap to the leader, the gap to you and the last lap time. Your own row stands out.
