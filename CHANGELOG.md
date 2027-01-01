@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.69
+
+- **Standings in practice and qualifying**: the two blocks now show the cars right ahead of and behind you on the track, with the gap in seconds and whether it shrinks or grows. This works straight away, also before anyone has set a lap time. Cars in the pits are skipped. The list still compares fastest laps, and races are unchanged.
+
 ## 1.68
 
 - **Overview** now looks like the other two screens while it waits for a session: black, with the otter logo, the clock and the status. The short explanation is still there, below it.
