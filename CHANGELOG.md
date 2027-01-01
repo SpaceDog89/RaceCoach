@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.68
+
+- **Overview** now looks like the other two screens while it waits for a session: black, with the otter logo, the clock and the status. The short explanation is still there, below it.
 ## 1.67
 
 - **New logo:** the Dashboard now has the otter with the blue helmet. You see it large while waiting for a session and small next to the gear. The otter is also at the top left of **Overview** and **Standings**.
