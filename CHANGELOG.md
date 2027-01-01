@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.72
+
+- **The radar is back**: a small radar on top of your game that appears as soon as someone is beside you or close behind. Switch it on under Settings. It now moves smoothly and no longer makes the game hitch when it appears.
+- The radar starts and stops together with RaceCoach. It works in iRacing, Automobilista 2, Le Mans Ultimate, F1 24, F1 25 and Assetto Corsa EVO.
+
 ## 1.71
 
 - **Standings**: a new layout. The two gaps are now below the list, and the track map is on the right and much larger, with the pit stops below it. In practice the map uses the full height.
