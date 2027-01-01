@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.75
+
+- **Dashboard and Standings**: the picture could shake in the RaceCoach window at certain window sizes, for example after you switched from the game to the desktop. That is fixed.
+
 ## 1.74
 
 - **OtterRacing livery for Automobilista 2**: you can now add the OtterRacing car to the game, for the Formula Ultimate Hybrid Gen3. The installer asks for it if the game is on your PC and the livery is not installed yet. You can also add or remove it under Settings.
