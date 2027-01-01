@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.65
+
+- New: use the **buttons on your steering wheel** to choose what you see while driving. You can set one button for **Overview in full screen**, one for **Dashboard in full screen**, and one to **switch** between the two. This works in every game and on your tablet too.
+- Set it up on the PC in **Settings > Buttons on your wheel**: click **Choose button**, then press the button on your wheel. Pick buttons you do not use in the game, because the game receives them too.
+- As long as you have not chosen a button, RaceCoach does not read your wheel.
 ## 1.64
 
 - The spotter now also gives feedback **after the corner**. If you got a driving tip, you hear just after that corner whether it worked: good, better but not enough yet, still the same, or a bit too much. This works for all tips: speed, braking too early or too late, coming in too fast, the throttle and your exit. If it was your fastest run through that corner, it tells you that too.
