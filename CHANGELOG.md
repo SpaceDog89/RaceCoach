@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.66
+
+- New: **Standings**, a third screen under **Drive** next to Overview and Dashboard, also in full screen. On the left you see who is in which position, with the gap to the leader, the gap to you and the last lap time. Your own row stands out.
+- Two large blocks show the car **ahead of you** and the car **behind you**: the gap, whether it gets **smaller or larger per lap**, in about how many laps you meet, and the gap in the last laps. Green is good for you, red is not.
+- It also shows your **tyre temperatures**, and whether you have enough **fuel** to reach the finish.
+- **Flags, penalties and the pit limiter** flash here just like on the Dashboard. The top bar also shows places gained or lost since the start, the time left in timed races and, in Automobilista 2, damage.
+- You can set a **wheel button** for it in **Settings > Buttons on your wheel**. The button that switches now goes through all three screens.
+- Works in Automobilista 2, iRacing, F1 and Le Mans Ultimate. Assetto Corsa EVO does not share other cars. iRacing does not share tyre temperatures while you drive, so they are left out there.
 ## 1.65
 
 - New: use the **buttons on your steering wheel** to choose what you see while driving. You can set one button for **Overview in full screen**, one for **Dashboard in full screen**, and one to **switch** between the two. This works in every game and on your tablet too.
