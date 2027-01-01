@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.74
+
+- **OtterRacing livery for Automobilista 2**: you can now add the OtterRacing car to the game, for the Formula Ultimate Hybrid Gen3. The installer asks for it if the game is on your PC and the livery is not installed yet. You can also add or remove it under Settings.
+- RaceCoach only adds its own files. If you already have your own liveries for this car, they are left alone.
+
 ## 1.72
 
 - **The radar is back**: a small radar on top of your game that appears as soon as someone is beside you or close behind. Switch it on under Settings. It now moves smoothly and no longer makes the game hitch when it appears.
