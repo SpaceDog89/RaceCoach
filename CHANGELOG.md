@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.64
+
+- The spotter now also gives feedback **after the corner**. If you got a driving tip, you hear just after that corner whether it worked: good, better but not enough yet, still the same, or a bit too much. This works for all tips: speed, braking too early or too late, coming in too fast, the throttle and your exit. If it was your fastest run through that corner, it tells you that too.
+- It looks at your previous lap and at your best attempt. If the next corner comes right up, it waits a moment and adds the corner number. If it is not clear whether it went better, it stays silent.
+- This is part of **Settings > Spotter > Driving tips per corner** and is on by default.
+- **Drive > Overview**: only the gap to your fastest lap turns green or red. Your current lap time next to it keeps a fixed colour.
 ## 1.63
 
 - **Drive > Overview** shows your current lap time again. The green or red box now spans the full width: the gap to your fastest lap on the left, the time of the lap you are driving now on the right. Both numbers are large, also in full screen and on your tablet and phone.
