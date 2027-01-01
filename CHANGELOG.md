@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.63
+
+- **Drive > Overview** shows your current lap time again. The green or red box now spans the full width: the gap to your fastest lap on the left, the time of the lap you are driving now on the right. Both numbers are large, also in full screen and on your tablet and phone.
 ## 1.62
 
 - Coming up next: a new track now comes after **14 days** instead of 7. The days still count from the moment everyone has set a valid time there. This also applies to the track that is up now.
