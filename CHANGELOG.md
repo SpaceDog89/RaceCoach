@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.70
+
+- **Standings**: tyres and fuel made way, because they are already on the Dashboard. In their place:
+  - A **map of the track with all cars**. You and the cars ahead of and behind you are larger and show their position.
+  - **Who has already made a pit stop**: in the list, on the map in green, and for the cars around you also in which lap. F1 and Le Mans Ultimate count the stops themselves; in iRacing and Automobilista 2, RaceCoach counts a stop when a car stands still in the pits.
+- **In how many laps you catch someone**, or they catch you, is now larger and in colour.
+- The track map also appears straight away when you drive a known track in a car you have not used there before.
+
 ## 1.69
 
 - **Standings in practice and qualifying**: the two blocks now show the cars right ahead of and behind you on the track, with the gap in seconds and whether it shrinks or grows. This works straight away, also before anyone has set a lap time. Cars in the pits are skipped. The list still compares fastest laps, and races are unchanged.
