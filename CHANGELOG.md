@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.62
+
+- Coming up next: a new track now comes after **14 days** instead of 7. The days still count from the moment everyone has set a valid time there. This also applies to the track that is up now.
+
 ## 1.61
 
 - The spotter's driving tips are much more specific. In Time Trial, Time Attack and Hot Stint it looks at how you took each corner on the previous lap and compares that with your best attempt. On the next lap it tells you just before the corner what could be better.
