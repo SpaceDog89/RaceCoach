@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.61
+
+- The spotter's driving tips are much more specific. In Time Trial, Time Attack and Hot Stint it looks at how you took each corner on the previous lap and compares that with your best attempt. On the next lap it tells you just before the corner what could be better.
+- New tips: you came in too fast and need to brake more, you should brake harder, you were too early on the throttle, or you should use a little less throttle. Before, it only told you to focus on your exit or to take it easier.
+- When corners follow each other closely, you often did not hear the tip at all. Now it comes before the first of those corners.
+- While you are still recovering from a spin or a trip off the track, you no longer get tips about the corners right after it. If the game invalidates your lap, the tips for the rest of that lap do continue.
+- You still hear three tips per lap at most. Prefer no tips? Turn them off under **Settings > Spotter > Driving tips per corner**.
 ## 1.60
 
 - **Drive > Overview** now has a **Full screen** button too, in the same place as on the Dashboard. The menu on the left, the title and the tabs disappear, and the gap to your fastest lap and the track map become larger.
