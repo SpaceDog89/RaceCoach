@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.71
+
+- **Standings**: a new layout. The two gaps are now below the list, and the track map is on the right and much larger, with the pit stops below it. In practice the map uses the full height.
+
 ## 1.70
 
 - **Standings**: tyres and fuel made way, because they are already on the Dashboard. In their place:
