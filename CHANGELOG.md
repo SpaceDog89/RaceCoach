@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.76
+
+- **Fastest time is shared right away**: with your own server, a new fastest lap is now sent a few seconds after the finish line instead of after the session. The rest of the session still goes after driving.
+- In iRacing the time is sent right away. The lap itself, to compare corner by corner, follows after the session, because iRacing only provides the racing line then.
+- The OtterRacing livery for Automobilista 2 is no longer part of RaceCoach. If you added it to your game, it stays there.
+
 ## 1.75
 
 - **Dashboard and Standings**: the picture could shake in the RaceCoach window at certain window sizes, for example after you switched from the game to the desktop. That is fixed.
